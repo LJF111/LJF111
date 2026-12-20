@@ -1,16 +1,18 @@
 [![小薯AI矩阵助手：多个小红书账号，一个窗口接待。点击查看产品与演示](assets/xiaoshu.png)](https://www.zhekehub.cn/platforms/xiaoshu-ai)
 
-<p align="center"><strong><a href="https://www.zhekehub.cn/platforms/xiaoshu-ai">进入小薯AI官网 · 咨询演示 ↗</a></strong>　 ·　 <a href="https://github.com/LJF111/LJF111/blob/master/assets/poster.png">查看高清宣传海报</a></p>
+<p align="center"><strong><a href="https://www.zhekehub.cn/platforms/xiaoshu-ai">官网与演示 ↗</a></strong>　 ·　 <a href="https://github.com/LJF111/LJF111/blob/master/assets/poster.png">高清宣传海报</a></p>
 
-**小薯AI智能矩阵助手** 是为小红书商家、客服和内容团队设计的 Windows 工作台。多个门店同时收到咨询时，你可以先查看各账号的未读消息，让规则回答常见问题，自己接手需要核实的订单。接待间隙，还能在同一个工作台准备素材、编辑笔记和查看评论。
+**小薯AI智能矩阵助手** 是为小红书商家、客服和内容团队设计的 Windows 工作台。
 
-## 多个账号的私信，集中到一个窗口
+多个门店同时收到咨询时，你可以先查看各账号的未读消息，让规则回答常见问题，自己接手需要核实的订单。接待间隙，还能在同一个工作台准备素材、编辑笔记和查看评论。
+
+## 多个账号，一个私信窗口
 
 选中会话就能看到消息来自哪个账号。私信和群聊分开查看，文字、图片、视频、表情都能在输入区发送。想把客户引到具体内容时，可以直接发笔记卡、大图卡、小图卡或优惠券卡。
 
 ![聚合私信工作台：左侧选择会话，右侧查看消息、规则命中和人工接管状态](assets/inbox.png)
 
-## 什么时候用规则，什么时候用 AI？
+## 规则、AI 和人工如何分工？
 
 - **问价格**：把“价格、多少钱、怎么卖”放在同一条规则里，先问清商品和规格。设置回复间隔后，同一客户连续追问时，不会反复收到同一句话。
 - **问物流**：把查物流的步骤写进知识库。没有命中规则时，AI 客服可以结合已启用的知识条目和对话上下文作答。
@@ -48,7 +50,7 @@
 
 </details>
 
-## 第一次使用，从一个账号开始
+## 第一次用，先接入一个账号
 
 1. **接入账号**：在 Windows 上启动小薯AI，完成软件授权，再扫码登录一个小红书账号。
 2. **试一条规则**：用「营业时间」做关键词，填入门店的实际营业时间，用另一个账号试发消息并检查回复。
@@ -58,6 +60,6 @@
 
 ---
 
-<p align="center"><strong>想看看自己的门店和客服团队怎么用？</strong></p>
+<p align="center"><strong>想看门店接待演示？</strong></p>
 <p align="center"><a href="https://www.zhekehub.cn/platforms/xiaoshu-ai"><img src="assets/poster.png" width="390" alt="小薯AI矩阵助手宣传海报，点击或扫码进入产品官网"></a></p>
 <p align="center"><strong><a href="https://www.zhekehub.cn/platforms/xiaoshu-ai">查看产品详情与演示方式 →</a></strong></p>
